@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>André Motos</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #111;
+            color: white;
+            margin: 0;
+        }
+
+        header {
+            background: #cc0000;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background: #222;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 10px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: red;
+        }
+
+        .container {
+            padding: 20px;
+        }
+
+        .sobre, .contato {
+            background: #222;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+        }
+
+        .moto {
+            background: #1a1a1a;
+            margin: 20px 0;
+            padding: 15px;
+            border-radius: 10px;
+        }
+
+        .moto img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        button {
+            background: red;
+            border: none;
+            padding: 10px;
+            color: white;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        button:hover {
+            background: #ff1a1a;
+        }
+
+        footer {
+            background: #000;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🏍️ ANDRÉ MOTOS </h1>
+    <p>Honda, Titan e muito mais</p>
+</header>
+
+<nav>
+    <a href="#">Início</a>
+    <a href="#">Motos</a>
+    <a href="#">Contato</a>
+</nav>
+
+<div class="container">
+
+    <!-- SOBRE -->
+    <div class="sobre">
+        <h2>👤 Sobre Nós</h2>
+        <p>
+            Olá, me chamo André e sou vendedor de motos. Trabalho com motos da linha Honda,
+            incluindo modelos como Titan, Fan e Bros, sempre buscando oferecer qualidade,
+            bons preços e confiança para meus clientes.
+        </p>
+
+        <p>
+            Meu objetivo é ajudar você a encontrar a moto ideal, seja para trabalho ou lazer.
+            Atendo com responsabilidade, transparência e sempre buscando a melhor negociação.
+        </p>
+
+        <p>
+            📞 Fale comigo pelo WhatsApp ou email!
+        </p>
+    </div>
+
+    <!-- MOTOS -->
+    <h2>Motos Disponíveis</h2>
+
+    <div class="moto">
+        <h3>Honda CG 160 Titan</h3>
+        <img src="https://via.placeholder.com/400x200">
+        <p><strong>Motor:</strong> 160cc</p>
+        <p><strong>Combustível:</strong> Flex</p>
+        <p><strong>Consumo:</strong> 40 km/l</p>
+        <p><strong>Ano:</strong> 2022</p>
+        <p><strong>Preço:</strong> R$ 14.500</p>
+        <button onclick="whats()">Tenho Interesse</button>
+    </div>
+
+    <div class="moto">
+        <h3>Honda Fan 160</h3>
+        <img src="https://via.placeholder.com/400x200">
+        <p><strong>Motor:</strong> 160cc</p>
+        <p><strong>Combustível:</strong> Flex</p>
+        <p><strong>Consumo:</strong> 45 km/l</p>
+        <p><strong>Ano:</strong> 2021</p>
+        <p><strong>Preço:</strong> R$ 13.800</p>
+        <button onclick="whats()">Tenho Interesse</button>
+    </div>
+
+    <div class="moto">
+        <h3>Honda Bros 160</h3>
+        <img src="https://via.placeholder.com/400x200">
+        <p><strong>Motor:</strong> 160cc</p>
+        <p><strong>Tipo:</strong> Trail</p>
+        <p><strong>Uso:</strong> Cidade e estrada</p>
+        <p><strong>Ano:</strong> 2023</p>
+        <p><strong>Preço:</strong> R$ 18.000</p>
+        <button onclick="whats()">Tenho Interesse</button>
+    </div>
+
+    <!-- CONTATO -->
+    <div class="contato">
+        <h2>📞 Contato</h2>
+        <p><strong>WhatsApp:</strong> (86) 99483-3438</p>
+        <p><strong>Email:</strong> andrecastro1398@gmail.com</p>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 ANDRÉ MOTOS</p>
+</footer>
+
+<script>
+function whats() {
+    window.open("https://wa.me/5586994833438");
+}
+</script>
+
+</body>
+</html>
